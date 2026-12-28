@@ -1,6 +1,6 @@
 # gmail-from-docs
 
-Gmailの返信文をGoogle Docsで共同編集し、元スレッドの返信下書きへ反映するChrome拡張機能
+Gmailの返信文をGoogle Docsで共同編集し、元スレッドの返信下書きへ反映するChrome拡張機能。
 
 ## 現在の実装
 
@@ -28,7 +28,7 @@ Gmailの返信文をGoogle Docsで共同編集し、元スレッドの返信下�
 12. 拡張機能の「詳細」から「拡張機能のオプション」を開く
 13. 「Googleアカウントを認証」を押し、権限を許可する
 
-トークンやメール本文は外部サーバーへ送信せず、Google APIとの通信だけに使用する
+トークンやメール本文は外部サーバーへ送信せず、Google APIとの通信だけに使用する。
 
 ## 利用手順
 
@@ -38,7 +38,7 @@ Gmailの返信文をGoogle Docsで共同編集し、元スレッドの返信下�
 4. Docs右上の「Gmailに反映」を押すと、元スレッドに下書きが作成または更新される
 5. 開いたGmailで宛先と本文を確認して送信する
 
-区切りマーカーを削除すると反映を停止する
+区切りマーカーを削除すると反映を停止する。
 
 ## テスト
 
@@ -47,7 +47,7 @@ npm test
 npm run check
 ```
 
-Chrome実機確認は[実機テスト手順](docs/manual-test.md)に従う
+Chrome実機確認は[実機テスト手順](docs/manual-test.md)に従う。
 
 ## 社内配布
 
@@ -65,4 +65,4 @@ Chrome実機確認は[実機テスト手順](docs/manual-test.md)に従う
 - 共有フォルダの指定UIは未実装
 - Google Workspaceの管理ポリシーにより認証やAPI利用が拒否される場合がある
 
-調査根拠と未確認事項は[実現可能性と制約](docs/feasibility.md)を参照
+調査根拠と未確認事項は[実現可能性と制約](docs/feasibility.md)を参照。
